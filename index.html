@@ -3,9 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Converter</title>
 </head>
 <body>
+    <div class="main">
+    <h1>Text Operations</h1>
+    <div class="input">
+        <input type="text" id="input" placeholder="Enter a number">
+    </div>
+    <div class="result" id="result">
+        <h2>Result:</h2>
+        <p id="output"></p>
+
+    </div>
+    <div class="buttons">
+        <button class="btn" onclick="UpperCase()"> Uppercase</button>
+        <button class="btn" onclick="LowerCase()"> Lowercase</button>
+        <button class="btn" onclick="CountWords()">Count Words</button>
+        <button class="btn" onclick="CountCharacters()">Count Characters</button>
+        </div>
+        </div>
+        
+
+        <script>
+            const input = document.getElementById('input');
+            const output = document.getElementById('output');
+            function UpperCase() {
+                let text = input.value;
+                output.innerText = text.toUpperCase();
+            }
+            function LowerCase() {
+                let text = input.value;
+                output.innerText = text.toLowerCase();
+            }
+            function CountWords() {
+                let text = input.value;
+                let words = text.trim().split(" ");
+                output.innerText = words.length;
+            }
+            function CountCharacters() {
+                let text = input.value;
+                output.innerText = text.length;
+            }
+
+        </script>
     
 </body>
 </html>
